@@ -22,3 +22,19 @@ sessions at USTP Villanueva Campus.
 - Justin G. Ihong
 
 Section: BSIT 3B
+
+## Application Features
+
+- Student registration and login
+- Browse available tutoring sessions
+- Search by subject or tutor
+- Filter sessions by category and day
+- Session booking with topic validation
+- Automatic available seat updates
+- Duplicate booking prevention
+- Booking cancellation
+- GPS check-in within 200 meters
+- Session reminder notifications
+- Profile photo using camera and gallery
+- Persistent local profile photo storage
+- Bottom tab and stack navigation
