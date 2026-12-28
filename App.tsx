@@ -1,40 +1,27 @@
 import { useState, useEffect } from 'react';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { StatusBar } from 'expo-status-bar';
 import { View, Text, FlatList, StyleSheet, TextInput, TouchableOpacity,Modal,Alert,ScrollView } from 'react-native';
 import SessionCard from './src/components/SessionCard';
 import { sessions } from './src/data/sessions';
 import { TutorSession } from './src/types/tutoring';
+import { supabase } from './src/lib/supabase';
 export default function App() {
   const [search, setSearch] = useState('');
   const [sessionList, setSessionList] = useState(sessions);
-  const [isLoaded, setIsLoaded] = useState(false);
-
+  
+  
 useEffect(() => {
   const loadSessions = async () => {
     try {
-      const savedSessions = await AsyncStorage.getItem(
-        'tutorhub_sessions'
-      );
+      const { data, error } = await supabase
+        .from('sessions')
+        .select('*')
+        .order('id', { ascending: true });
 
-      if (savedSessions !== null) {
-        const storedSessions: TutorSession[] =
-  JSON.parse(savedSessions);
+      if (error) throw error;
 
-setSessionList(
-  sessions.map((session) => {
-    const saved = storedSessions.find(
-      (item) => item.id === session.id
-    );
-
-    return saved
-      ? { ...session, seats: saved.seats }
-      : session;
-  })
-);
-      }
-
-      setIsLoaded(true);
+      setSessionList(data);
+      console.log('Sessions loaded from Supabase:', data.length);
     } catch (error) {
       console.log('Error loading sessions:', error);
     }
@@ -42,22 +29,7 @@ setSessionList(
 
   loadSessions();
 }, []);
-useEffect(() => {
-  if (!isLoaded) return;
 
-  const saveSessions = async () => {
-    try {
-      await AsyncStorage.setItem(
-        'tutorhub_sessions',
-        JSON.stringify(sessionList)
-      );
-    } catch (error) {
-      console.log('Error saving sessions:', error);
-    }
-  };
-
-  saveSessions();
-}, [sessionList, isLoaded]);
   const [selectedSession, setSelectedSession] =
   useState<TutorSession | null>(null);
   const [category, setCategory] = useState('All');
