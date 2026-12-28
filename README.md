@@ -57,3 +57,14 @@ Section: BSIT 3B
    ```
 
 6. Scan the QR code using Expo Go on Android.
+
+## Application Architecture
+
+- React Navigation handles bottom tab and stack navigation.
+- Zustand manages search and booking states.
+- TanStack Query handles database fetching and caching.
+- AuthContext manages authentication and user sessions.
+- Supabase provides authentication and database services.
+- AsyncStorage and Expo FileSystem provide local profile photo storage.
+- Expo Location supports GPS-based check-in.
+- Expo Notifications handles session reminders.
