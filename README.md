@@ -68,3 +68,27 @@ Section: BSIT 3B
 - AsyncStorage and Expo FileSystem provide local profile photo storage.
 - Expo Location supports GPS-based check-in.
 - Expo Notifications handles session reminders.
+
+## Testing Results
+
+The application was tested on an Android device
+using Expo Go.
+
+| Feature | Status |
+|---|---|
+| Login and Registration | Passed |
+| Search and Category Filter | Passed |
+| Day Filter | Passed |
+| Booking and Topic Validation | Passed |
+| Automatic Seat Updates | Passed |
+| Duplicate Booking Prevention | Passed |
+| Booking Cancellation | Passed |
+| GPS Check-in (Demo Location) | Passed |
+| Notifications (5-second Demo) | Passed |
+| Camera and Gallery | Passed |
+| Profile Photo Persistence | Passed |
+| Navigation and Logout | Passed |
+| Keyboard Layout | Passed |
+
+Final APK testing and production GPS coordinates
+and reminder timing verification are pending.
