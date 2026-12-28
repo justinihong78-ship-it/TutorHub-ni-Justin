@@ -92,3 +92,27 @@ using Expo Go.
 
 Final APK testing and production GPS coordinates
 and reminder timing verification are pending.
+
+## Android APK Build
+
+Before building the Android APK, validate the project:
+
+```bash
+npm run typecheck
+npm run doctor
+```
+
+Log in to your Expo account:
+
+```bash
+npx eas-cli login
+```
+
+Build the Android APK using EAS:
+
+```bash
+npx eas-cli build --platform android --profile preview
+```
+
+After a successful build, download and install
+the APK on an Android device for final testing.
