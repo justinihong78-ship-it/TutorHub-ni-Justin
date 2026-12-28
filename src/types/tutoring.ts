@@ -1,7 +1,7 @@
 export type Category =
   'Programming' | 'Math' | 'Science' |
-  'Languages' | 'Business';
-
+  'Languages' | 'Business' |
+  'Networking' | 'Database' | 'Web';
 export type Day =
   'Mon' | 'Tue' | 'Wed' |
   'Thu' | 'Fri' | 'Sat';
