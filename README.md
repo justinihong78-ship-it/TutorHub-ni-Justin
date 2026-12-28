@@ -116,3 +116,13 @@ npx eas-cli build --platform android --profile preview
 
 After a successful build, download and install
 the APK on an Android device for final testing.
+
+## Security and Privacy
+
+- Supabase Authentication manages student accounts.
+- Row Level Security policies control database access.
+- The application uses a client-side publishable key.
+- Private credentials and environment files must not
+  be committed to the repository.
+- GPS location is used for session check-in.
+- Profile photos are stored locally on the device.
