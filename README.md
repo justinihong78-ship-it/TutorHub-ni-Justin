@@ -38,3 +38,22 @@ Section: BSIT 3B
 - Profile photo using camera and gallery
 - Persistent local profile photo storage
 - Bottom tab and stack navigation
+
+## Installation and Setup
+
+1. Clone the TutorHub GitHub repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the required dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure the Supabase connection.
+5. Start the Expo development server:
+
+   ```bash
+   npx expo start
+   ```
+
+6. Scan the QR code using Expo Go on Android.
