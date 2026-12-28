@@ -7,28 +7,29 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "plugins": [
-  [
-    "expo-location",
-    {
-      "locationWhenInUsePermission": "Allow TutorHub to access your location for session check-in."
-    }
-  ],
-  [
-    "expo-image-picker",
-    {
-      "photosPermission": "Allow TutorHub to access your profile photos.",
-      "cameraPermission": "Allow TutorHub to take your profile photo.",
-      "microphonePermission": false
-    }
-  ],
-  "expo-notifications"
-],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow TutorHub to access your location for session check-in."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow TutorHub to access your profile photos.",
+          "cameraPermission": "Allow TutorHub to take your profile photo.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications",
+      "expo-font"
+    ],
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "package": "com.justinihong.tutorhub",
-"versionCode": 1,
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
