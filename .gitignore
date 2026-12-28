@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+
+# Android build artifacts
+*.apk
+*.aab
